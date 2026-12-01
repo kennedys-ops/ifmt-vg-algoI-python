@@ -5,13 +5,10 @@
     python calculadora.py
 
 ## O que ela faz
-
-(escreva aqui)
+ela calcula qualquer numero
 
 ## Limitação conhecida
-
-(escreva aqui)
+ainda não vi
 
 ## Um bug que encontrei
-
-(qual foi o erro, como você achou — traceback ou breakpoint — e como corrigiu)
+não pode colocar letras pois da erro
